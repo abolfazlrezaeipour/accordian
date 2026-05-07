@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <div class="container">
+        <div class="accordion">
+            <p class="titleText">+ javascript</p>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit et, cumque laudantium id suscipit obcaecati illo libero eos ad, magni, unde autem consequuntur odio. Porro quaerat, et voluptatum inventore voluptas vitae hic mollitia veritatis ex dolores odit. Nobis nisi deleniti consequuntur, assumenda aut vitae unde aperiam inventore voluptates. Molestiae, nesciunt?</p>
+            </div>
+        </div>
+        <div class="accordion">
+            <p class="titleText">+ phyton</p>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit et, cumque laudantium id suscipit obcaecati illo libero eos ad, magni, unde autem consequuntur odio. Porro quaerat, et voluptatum inventore voluptas vitae hic mollitia veritatis ex dolores odit. Nobis nisi deleniti consequuntur, assumenda aut vitae unde aperiam inventore voluptates. Molestiae, nesciunt?</p>
+            </div>
+        </div>
+        <div class="accordion">
+            <p class="titleText">+ php</p>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit et, cumque laudantium id suscipit obcaecati illo libero eos ad, magni, unde autem consequuntur odio. Porro quaerat, et voluptatum inventore voluptas vitae hic mollitia veritatis ex dolores odit. Nobis nisi deleniti consequuntur, assumenda aut vitae unde aperiam inventore voluptates. Molestiae, nesciunt?</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- ----------------------- -->
+
+    <!-- <div class="container">
+        <div class="accordion">
+            <div class="title">php</div>
+            <div class="content">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias voluptate architecto tempore totam vero nam ea nostrum neque est? Corrupti a ullam quo! Itaque excepturi quod molestiae quidem accusamus cumque reprehenderit sequi nobis veniam tenetur tempore exercitationem similique quibusdam corporis laborum, nihil autem magnam eligendi ullam voluptatum esse sit illum! Perspiciatis voluptate dolorem nemo at aliquid, aspernatur tenetur, nobis nam deserunt, voluptates eaque libero cum sapiente. Vero eius et dolore tempore delectus tenetur, voluptate recusandae unde. Dolores, id delectus. Repellat illum exercitationem doloremque sit! Nulla perferendis quos soluta in itaque impedit aperiam necessitatibus unde. Saepe expedita praesentium vero perspiciatis?
+            </div>
+        </div>
+        <div class="accordion">
+            <div class="title">javascript</div>
+            <div class="content">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias voluptate architecto tempore totam vero nam ea nostrum neque est? Corrupti a ullam quo! Itaque excepturi quod molestiae quidem accusamus cumque reprehenderit sequi nobis veniam tenetur tempore exercitationem similique quibusdam corporis laborum, nihil autem magnam eligendi ullam voluptatum esse sit illum! Perspiciatis voluptate dolorem nemo at aliquid, aspernatur tenetur, nobis nam deserunt, voluptates eaque libero cum sapiente. Vero eius et dolore tempore delectus tenetur, voluptate recusandae unde. Dolores, id delectus. Repellat illum exercitationem doloremque sit! Nulla perferendis quos soluta in itaque impedit aperiam necessitatibus unde. Saepe expedita praesentium vero perspiciatis?
+            </div>
+        </div>
+        <div class="accordion">
+            <div class="title">c++</div>
+            <div class="content">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam molestias voluptate architecto tempore totam vero nam ea nostrum neque est? Corrupti a ullam quo! Itaque excepturi quod molestiae quidem accusamus cumque reprehenderit sequi nobis veniam tenetur tempore exercitationem similique quibusdam corporis laborum, nihil autem magnam eligendi ullam voluptatum esse sit illum! Perspiciatis voluptate dolorem nemo at aliquid, aspernatur tenetur, nobis nam deserunt, voluptates eaque libero cum sapiente. Vero eius et dolore tempore delectus tenetur, voluptate recusandae unde. Dolores, id delectus. Repellat illum exercitationem doloremque sit! Nulla perferendis quos soluta in itaque impedit aperiam necessitatibus unde. Saepe expedita praesentium vero perspiciatis?
+            </div>
+        </div>
+    </div> -->
+
+
+    <script>
+        var myBox = document.querySelectorAll(".titleText");
+        myBox.forEach(item =>{
+            item.addEventListener("click",()=>{
+                if(item.nextElementSibling.style.height){
+                    item.nextElementSibling.style.height = null;
+                }
+                else{
+                item.nextElementSibling.style.height = item.nextElementSibling.scrollHeight+"px";
+                }
+            })
+        })
+
+
+
+        // ----------------------------
+
+
+        // var accor = document.querySelectorAll(".title");
+        // accor.forEach(item=>{
+        //     item.addEventListener("click",()=>{
+        //         item.classList.toggle("active");
+        //         var content = item.nextElementSibling;
+        //         if (content.style.height) {
+        //             content.style.height = null;
+        //         }
+        //         else{
+        //             content.style.height = content.scrollHeight+"px";
+        //         }
+        //     })
+        // })
+    </script>
+</body>
+</html>

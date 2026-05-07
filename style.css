@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffdd00;
+}
+.container{
+    width: 500px;
+    margin: 20px auto;
+}
+.container .titleText{
+    background-color: #002fff;
+    color: #fff;
+    padding: 10px; 
+    cursor: pointer;
+    font-size: 18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.accordion div{
+    overflow: hidden;
+    background-color: #fff;
+    height: 0;
+    transition: all 0.3s ease-in-out;
+    padding: 0px 17px;
+} 
+
+
+/* ----------------- */
+
+/* body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: yellow;
+}
+.container{
+    width: 650px;
+    margin: auto;
+}
+.accordion .title{
+    background-color: rgb(0, 81, 255);
+    font-size: 20px;
+    padding: 10px;
+    color: snow;
+    cursor: pointer;
+}
+.accordion .title::before{
+    content: "+";
+    height: 15px;
+    width: 15px;
+    margin-right: 10px;
+}
+.accordion .content {
+    background-color: snow;
+    height: 0;
+    overflow: hidden;
+    transition: all 0.5s ease-in-out;
+    padding: 0px 7px;
+} */
